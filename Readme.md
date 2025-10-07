@@ -1,25 +1,17 @@
-
-# Influencia de las IAs en el aprendizaje humano
-
-> [!NOTE]
-> Aprende cómo la inteligencia artificial está transformando el proceso educativo.
-
 # Índice
 
 - [Descripción general](#descripción-general)
 - [Motivación](#motivación)
-- [Características principales](#características-principales)
-- [Ventajas y desventajas](#ventajas-y-desventajas)
 - [Colores representativos](#colores-representativos)
 - [Notas al pie](#notas-al-pie)
 
-# Descripción general
+## Descripción general
 
-La **influencia** de las *IAs* en el aprendizaje humano es cada vez mayor.  
+La **influencia** de las IAs* en el aprendizaje humano es cada vez mayor.  
 Las tecnologías como ChatGPT, sistemas de tutoría automática y generación de contenido han modificado la manera en que aprendemos.<br/>
 El potencial y los riesgos son temas de debate en la comunidad educativa.<br/>
 
-# Motivación
+## Motivación
 
 > El aprendizaje personalizado y adaptativo es posible gracias a la IA.
 
@@ -27,20 +19,14 @@ El potencial y los riesgos son temas de debate en la comunidad educativa.<br/>
 - Generación de exámenes y tareas.
 - Asistentes inteligentes para resolver dudas.
 
-# Características principales
-
+## Características principales
 1. Aprendizaje adaptativo
 2. Evaluación automática
-3. Generación de materiales didácticos
-   - Textos personalizados
-     - Ejercicios prácticos
-   - Videos interactivos
-4. Monitoreo y análisis de avance
-
+@@ -40,27 +40,27 @@ El potencial y los riesgos son temas de debate en la comunidad educativa.<br/>
 > [!TIP]
 > Integrar IA puede mejorar la motivación del alumnado.
 
-# Ventajas y desventajas
+## Ventajas y desventajas
 
 | Ventajas          | Desventajas          |
 |-------------------|---------------------|
@@ -48,30 +34,27 @@ El potencial y los riesgos son temas de debate en la comunidad educativa.<br/>
 | Acceso rápido a recursos | Pérdida de pensamiento crítico|
 | Corrección instantánea   | Problemas de privacidad|
 
-# Colores representativos
+## Colores representativos
 
 El color base suele ser `#1fa463`
 
-# Imágenes 
+## Imágenes 
 
 ![tenor.gif](tenor.gif)
 
-# Vínculos
+## Vínculos
 
 Descubre más en [OpenAI](https://openai.com/).
 
-# Listas
+## Listas
 
 - Algoritmos
 - Modelos de lenguaje
-- Plataformas educativas
-
-1. Definir objetivo educativo
-2. Seleccionar herramienta de IA
+Descubre más en [OpenAI](https://openai.com/).
 3. Medir impacto
 
 
-# Listas de tareas
+## Listas de tareas
 
 - [x] Plantear tema
 - [x] Investigar aplicaciones de IA
@@ -79,13 +62,11 @@ Descubre más en [OpenAI](https://openai.com/).
 - [ ] Añadir referencias científicas
 
 
-# Usar emojis
+## Usar emojis
 
 La IA lo hace **más fácil** :rocket: :computer: :bulb:
 
 
-# Notas al pie
+## Notas al pie
 
 El análisis es preliminar[^1].
-
-[^1]: Revisión sujeta a cambios y nuevas evidencias.
