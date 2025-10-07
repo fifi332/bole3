@@ -15,7 +15,7 @@
 
 # Descripción general
 
-La **influencia** de las *IAs en el aprendizaje humano es cada vez mayor.  
+La **influencia** de las *IAs* en el aprendizaje humano es cada vez mayor.  
 Las tecnologías como ChatGPT, sistemas de tutoría automática y generación de contenido han modificado la manera en que aprendemos.<br/>
 El potencial y los riesgos son temas de debate en la comunidad educativa.<br/>
 
